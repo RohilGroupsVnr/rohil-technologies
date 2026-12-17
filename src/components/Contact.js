@@ -83,7 +83,7 @@ const Contact = () => {
     {
       id: 3,
       title: "Email",
-      value: "rohiltechnologies@gmail.com",
+      value: "info@rohiltechnologies.com",
       icon: <Icon icon="mdi:email" width={28} height={28} />,
     },
   ];

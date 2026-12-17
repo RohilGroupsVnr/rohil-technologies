@@ -427,7 +427,7 @@ const Footer = () => {
                   <Email />
                 </ListItemIcon>
                 <ListItemText
-                  primary="admin@rohiltechnologies.com"
+                  primary="info@rohiltechnologies.com"
                   primaryTypographyProps={{
                     sx: { color: "#fff", opacity: 0.9 },
                   }}

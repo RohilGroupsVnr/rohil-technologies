@@ -50,7 +50,7 @@ const SubscribeSection = () => {
       e.target.reset(); // Clear the field
     } catch (error) {
       console.error("Failed to send:", error); // Logs to browser console for debugging
-      alert("Oops! Try again or email admin@rohiltechnologies.com directly.");
+      alert("Oops! Try again or email info@rohiltechnologies.com directly.");
     } finally {
       setIsLoading(false); // NEW: Hide loading
     }

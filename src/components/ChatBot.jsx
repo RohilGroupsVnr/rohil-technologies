@@ -129,7 +129,7 @@ export default function ChatBot() {
       msg.includes("job") ||
       msg.includes("opening")
     )
-      return "Openings: Business Development Executive (Female only), Software Trainee, Digital Marketing Executive (SEO/PPC). Apply at admin@rohiltechnologies.com. Interested in one?";
+      return "Openings: Business Development Executive (Female only), Software Trainee, Digital Marketing Executive (SEO/PPC). Apply at info@rohiltechnologies.com. Interested in one?";
 
     // Blog
     if (msg.includes("blog"))

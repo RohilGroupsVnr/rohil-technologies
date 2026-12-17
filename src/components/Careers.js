@@ -38,7 +38,7 @@ const jobOpenings = [
     experience: "3-6 Year",
     location:
       "Virudunagar (Candidates from Virudunagar and surrounding areas only)",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
   {
     title: "Tele caller - Insight Sales",
@@ -63,7 +63,7 @@ const jobOpenings = [
     experience: "1+ Years",
     location:
       "Virudunagar (Candidates from Virudunagar and surrounding areas only)",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
 
   {
@@ -95,7 +95,7 @@ const jobOpenings = [
     location:
       "Virudhunagar (Candidates from nearby areas preferred)",
 
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
   // {
   //   title: "Digital Marketing Executive",
@@ -116,7 +116,7 @@ const jobOpenings = [
   //   experience: "Minimum 1 Year (Freshers welcome)",
   //   location:
   //     "Virudunagar (Candidates from Virudunagar and surrounding areas only)",
-  //   apply: "Send your resume to admin@rohiltechnologies.com",
+  //   apply: "Send your resume to info@rohiltechnologies.com",
   // },
   {
     title: "Graphic Designer / Video Editor",
@@ -142,7 +142,7 @@ const jobOpenings = [
     experience: "1 Year",
     location:
       "Virudunagar (Candidates from Virudunagar and surrounding areas only)",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
   {
   title: "Software Developer",
@@ -173,7 +173,7 @@ const jobOpenings = [
 
   experience: "2+ Years",
   location: "Virudhunagar (Candidates from nearby areas preferred)",
-  apply: "Send your resume to admin@rohiltechnologies.com",
+  apply: "Send your resume to info@rohiltechnologies.com",
 },
  {
     title: "Telecaller",
@@ -202,7 +202,7 @@ const jobOpenings = [
 
     experience: "Freshers / Experienced",
     location: "Virudhunagar",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
 
   {
@@ -233,7 +233,7 @@ const jobOpenings = [
 
     experience: "5+ Years",
     location: "Virudhunagar",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
 
   {
@@ -264,7 +264,7 @@ const jobOpenings = [
 
     experience: "2+ Years",
     location: "Virudhunagar",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
 
   {
@@ -295,7 +295,7 @@ const jobOpenings = [
 
     experience: "Experienced / Freshers",
     location: "Virudhunagar",
-    apply: "Send your resume to admin@rohiltechnologies.com",
+    apply: "Send your resume to info@rohiltechnologies.com",
   },
 ];
 

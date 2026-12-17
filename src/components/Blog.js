@@ -1084,7 +1084,7 @@ ${message}`;
             <br />
             <strong>Website:</strong> www.rohiltechnologies.com
             <br />
-            <strong>Email:</strong> admin@rohiltechnologies.com
+            <strong>Email:</strong> info@rohiltechnologies.com
             <br />
             <strong>Phone:</strong> 9751867879
           </Typography>
@@ -1304,7 +1304,7 @@ ${message}`;
             <br />
             <strong>Website:</strong> www.rohiltechnologies.com
             <br />
-            <strong>Email:</strong> admin@rohiltechnologies.com
+            <strong>Email:</strong> info@rohiltechnologies.com
             <br />
             <strong>Phone:</strong> 9751867879
           </Typography>
@@ -1475,7 +1475,7 @@ ${message}`;
             <br />
             <strong>Website:</strong> www.rohiltechnologies.com
             <br />
-            <strong>Email:</strong> admin@rohiltechnologies.com
+            <strong>Email:</strong> info@rohiltechnologies.com
             <br />
             <strong>Phone:</strong> 9751867879
           </Typography>
@@ -1660,7 +1660,7 @@ ${message}`;
             <br />
             <strong>Website:</strong> www.rohiltechnologies.com
             <br />
-            <strong>Email:</strong> admin@rohiltechnologies.com
+            <strong>Email:</strong> info@rohiltechnologies.com
             <br />
             <strong>Phone:</strong> 9751867879
           </Typography>
